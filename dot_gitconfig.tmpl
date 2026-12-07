@@ -4,7 +4,7 @@
         {{ if eq .profile "personal" -}}
         signingkey = ~/.ssh/id_ecdsa
         {{ else if eq .profile "work" -}}
-        signingkey = ~/.ssh/id_ed25519
+        signingkey = ~/.ssh/id_ecdsa-work
         {{ end }}
 
 [gpg]

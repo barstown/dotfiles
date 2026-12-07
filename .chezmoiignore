@@ -10,6 +10,8 @@ key.txt.age
 
 # Personal ignores
 {{- if eq .profile "personal" }}
+.ssh/id_ecdsa-work
+.ssh/id_ecdsa-work.pub
 .ssh/id_ed25519
 .ssh/id_ed25519.pub
 {{- end }}
