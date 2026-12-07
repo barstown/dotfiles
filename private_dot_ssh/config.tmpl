@@ -6,7 +6,7 @@ Host login {{ .bastionHost }}
   IdentityFile ~/.ssh/id_ecdsa
   {{- else if eq .profile "work" }}
   User barstown
-  IdentityFile ~/.ssh/id_ed25519
+  IdentityFile ~/.ssh/id_ecdsa-work
   {{- end }}
 
 {{ if eq .profile "personal" -}}
@@ -26,11 +26,11 @@ Host *.lab.barstow.xyz *.lab.internal
 Host *.ohio.edu
   ProxyJump login
   User barstown
-  IdentityFile ~/.ssh/id_ed25519
+  IdentityFile ~/.ssh/id_ecdsa-work
   # ForwardAgent yes
 
 Host *.private
   ProxyJump login
   User barstown
-  IdentityFile ~/.ssh/id_ed25519
+  IdentityFile ~/.ssh/id_ecdsa-work
 {{- end }}
