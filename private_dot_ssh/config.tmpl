@@ -3,8 +3,7 @@ Host login {{ .bastionHost }}
   ProxyJump none
   {{- if eq .profile "personal" }}
   User kyle
-  IdentityFile ~/.ssh/id_ed25519_sk_rk_Yubi5CNFC-Orange
-  IdentityFile ~/.ssh/id_ed25519_sk_rk_Yubi5CNFC-Green
+  IdentityFile ~/.ssh/id_ecdsa
   {{- else if eq .profile "work" }}
   User barstown
   IdentityFile ~/.ssh/id_ed25519
@@ -19,8 +18,7 @@ Host udmp
 
 Host *.lab.barstow.xyz *.lab.internal
   ProxyJump login
-  IdentityFile ~/.ssh/id_ed25519_sk_rk_Yubi5CNFC-Orange
-  IdentityFile ~/.ssh/id_ed25519_sk_rk_Yubi5CNFC-Green
+  IdentityFile ~/.ssh/id_ecdsa
   # ForwardAgent yes
 {{- end }}
 

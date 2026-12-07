@@ -2,7 +2,7 @@
         name = Kyle Barstow
         email = {{ .gitEmail }}
         {{ if eq .profile "personal" -}}
-        signingkey = ~/.ssh/id_ed25519_sk_rk_Yubi5CNFC-Orange
+        signingkey = ~/.ssh/id_ecdsa
         {{ else if eq .profile "work" -}}
         signingkey = ~/.ssh/id_ed25519
         {{ end }}
