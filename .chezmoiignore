@@ -25,6 +25,8 @@ key.txt.age
 .kube
 .ssh/id_ecdsa
 .ssh/id_ecdsa.pub
+.ssh/id_ecdsa_ansible-sa
+.ssh/id_ecdsa_ansible-sa.pub
 .ssh/id_ed25519_ansible-sa
 .ssh/id_ed25519_ansible-sa.pub
 .ssh/id_ed25519_ansible-sa.pub
