@@ -12,29 +12,18 @@ key.txt.age
 {{- if eq .profile "personal" }}
 .ssh/id_ecdsa-work
 .ssh/id_ecdsa-work.pub
-.ssh/id_ed25519
-.ssh/id_ed25519.pub
 {{- end }}
 
 # Work ignores
 {{- if eq .profile "work" }}
+.ansible/.vault-pass_ansible-controller
 .ansible/.vault-pass_ansible-controller-config
 .cloudflared
-.config/incus
 .config/sops/age/keys.txt
 .kube
 .ssh/id_ecdsa
-.ssh/id_ecdsa.pub
 .ssh/id_ecdsa_ansible-sa
 .ssh/id_ecdsa_ansible-sa.pub
-.ssh/id_ed25519_ansible-sa
-.ssh/id_ed25519_ansible-sa.pub
-.ssh/id_ed25519_ansible-sa.pub
-.ssh/id_ed25519_sk_rk_Yubi5CNFC-Green
-.ssh/id_ed25519_sk_rk_Yubi5CNFC-Green.pub
-.ssh/id_ed25519_sk_rk_Yubi5CNFC-Orange
-.ssh/id_ed25519_sk_rk_Yubi5CNFC-Orange.pub
+.ssh/id_ecdsa.pub
 .talos
-.vault-pass.privileged
-.vault-pass.standard
 {{- end }}
