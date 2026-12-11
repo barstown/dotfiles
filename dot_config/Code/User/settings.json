@@ -58,6 +58,7 @@
   "rewrap.autoWrap.enabled": true,
   "telemetry.feedback.enabled": false,
   "telemetry.telemetryLevel": "off",
+  "terminal.integrated.defaultProfile.linux": "fish",
   "vscode.env.isTelemetryEnabled": false,
   "vsicons.dontShowNewVersionMessage": true,
   "workbench.colorTheme": "Dracula Theme",
